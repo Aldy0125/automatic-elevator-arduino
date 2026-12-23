@@ -1,41 +1,41 @@
-# Smart Elevator Control System (3 Lantai)
+# Simulasi kendali lift tiga lantai
 
-## Overview
+## Gambaran umum
 Proyek ini merupakan simulasi sistem lift 3 lantai berbasis Arduino yang dibuat menggunakan Wokwi. Sistem dirancang untuk mensimulasikan cara kerja lift pada dunia nyata, termasuk pemilihan lantai, pergerakan lift, serta pintu otomatis.
 
 ## Tujuan
 - Memahami konsep sistem kontrol pada lift  
-- Mengimplementasikan logika embedded system menggunakan Arduino  
+- Mengimplementasikan logika sistem tertanam menggunakan Arduino  
 - Mensimulasikan sistem otomasi sederhana  
-- Menjadi prototipe dasar sistem elevator modern  
+- Menjadi prototipe dasar sistem lift modern  
 
 ## Fitur
-- Pemilihan lantai menggunakan push button (3 lantai)  
+- Pemilihan lantai menggunakan tombol (3 lantai)  
 - Indikator posisi lantai menggunakan LED  
 - Pintu otomatis menggunakan motor servo  
-- Simulasi pergerakan lift antar lantai  
+- Simulasi pergerakan lift antarlantai  
 - Sistem logika kontrol berbasis program  
 
 ## Teknologi yang Digunakan
 - Arduino Uno  
-- Wokwi Simulator  
-- Motor Servo  
-- Push Button  
+- Simulator Wokwi  
+- Motor servo  
+- Tombol  
 - LED  
-- Embedded C/C++  
+- C/C++ untuk mikrokontroler  
 
 ## Cara Kerja Sistem
 1. Pengguna menekan tombol lantai tujuan  
-2. Sistem membaca input dan menentukan lantai tujuan  
-3. Lift bergerak menuju lantai yang dipilih (simulasi delay)  
+2. Sistem membaca masukan dan menentukan lantai tujuan  
+3. Lift bergerak menuju lantai yang dipilih (waktu tempuh disimulasikan dengan jeda)  
 4. LED menunjukkan posisi lantai saat ini  
 5. Setelah sampai, pintu terbuka secara otomatis  
 6. Pintu tertutup kembali setelah beberapa detik  
 
-## Preview Proyek
-![Elevator Simulation](simulation.png)
+## Tampilan simulasi
+![Simulasi lift](simulation.png)
 
-## Link Simulasi
+## Tautan simulasi
 https://wokwi.com/projects/460811787978523649
 
 ## Struktur Proyek
@@ -47,7 +47,7 @@ smart-elevator-arduino/
 
 ## Pengembangan Selanjutnya
 - Menambahkan LCD untuk menampilkan status lantai  
-- Implementasi sistem antrian (queue)  
+- Implementasi sistem antrean  
 - Penambahan buzzer sebagai notifikasi  
 - Integrasi IoT menggunakan ESP32  
 
