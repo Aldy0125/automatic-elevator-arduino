@@ -1,20 +1,8 @@
 # Simulasi kendali lift tiga lantai
 
-## Gambaran umum
-Proyek ini merupakan simulasi sistem lift 3 lantai berbasis Arduino yang dibuat menggunakan Wokwi. Sistem dirancang untuk mensimulasikan cara kerja lift pada dunia nyata, termasuk pemilihan lantai, pergerakan lift, serta pintu otomatis.
+## Tujuan simulasi
 
-## Tujuan
-- Memahami konsep sistem kontrol pada lift  
-- Mengimplementasikan logika sistem tertanam menggunakan Arduino  
-- Mensimulasikan sistem otomasi sederhana  
-- Menjadi prototipe dasar sistem lift modern  
-
-## Fitur
-- Pemilihan lantai menggunakan tombol (3 lantai)  
-- Indikator posisi lantai menggunakan LED  
-- Pintu otomatis menggunakan motor servo  
-- Simulasi pergerakan lift antarlantai  
-- Sistem logika kontrol berbasis program  
+Simulasi Wokwi ini memperlihatkan cara Arduino memilih lantai tujuan dari tiga tombol. LED menunjukkan posisi lift, sedangkan motor servo menyimulasikan pintu. Waktu perjalanan diwakili oleh jeda dalam program.
 
 ## Teknologi yang Digunakan
 - Arduino Uno  
@@ -33,17 +21,15 @@ Proyek ini merupakan simulasi sistem lift 3 lantai berbasis Arduino yang dibuat 
 6. Pintu tertutup kembali setelah beberapa detik  
 
 ## Tampilan simulasi
-![Simulasi lift](simulation.png)
+![Simulasi lift](diagram.png)
 
 ## Tautan simulasi
 https://wokwi.com/projects/460811787978523649
 
-## Struktur Proyek
-smart-elevator-arduino/
-- code.ino
-- diagram.png
-- README.md
+## Berkas simulasi
 
+- [Program Arduino](main%20ino) disimpan dengan nama `main ino`.
+- [Diagram rangkaian](diagram.png) menunjukkan sambungan komponen.
 
 ## Pengembangan Selanjutnya
 - Menambahkan LCD untuk menampilkan status lantai  
